@@ -1,0 +1,23 @@
+﻿# MCP Server Framework
+mcp[server]>=1.0.0
+
+# Web Framework (for HTTP transport, if needed)
+fastapi>=0.104.0
+uvicorn>=0.24.0
+
+# FHIR Client
+httpx>=0.25.0
+
+# AI/LLM
+openai>=1.12.0
+google-generativeai>=0.3.0
+
+# Security + Validation
+pydantic>=2.5.0
+python-dotenv>=1.0.0
+structlog>=23.2.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
+pytest-httpx>=0.28.0
